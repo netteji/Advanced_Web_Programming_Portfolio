@@ -1,0 +1,5 @@
+.demo {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-auto-rows: minmax(80px,auto);
+}

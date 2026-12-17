@@ -1,0 +1,6 @@
+.demo {
+    overflow: auto;
+}
+.item {
+    min-width: 250px;
+}

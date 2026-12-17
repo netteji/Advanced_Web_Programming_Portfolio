@@ -1,0 +1,9 @@
+.demo {
+    display: flex;
+    overflow: auto;
+    scroll-snap-type: x mandatory;
+}
+.item {
+    min-width: 80%;
+    scroll-snap-align: start;
+}

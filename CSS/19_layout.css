@@ -1,0 +1,6 @@
+.item {
+    border: 2px dashed #777;
+}
+.item:hover {
+    border-color: blue;
+}

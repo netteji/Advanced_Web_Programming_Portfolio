@@ -1,0 +1,10 @@
+.item {
+    background: linear-gradient(90deg,#ddd,#fff,#ddd);
+    background-size: 200%;
+    animation: shine 2s infinite;
+}
+@keyframes shine {
+    to {
+        background-position: -200%;
+    }
+}

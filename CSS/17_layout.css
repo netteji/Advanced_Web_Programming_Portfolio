@@ -1,0 +1,6 @@
+.demo {
+    columns: 3 120px;
+}
+.item {
+    break-inside: avoid;
+}

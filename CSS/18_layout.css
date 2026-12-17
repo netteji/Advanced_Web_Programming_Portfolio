@@ -1,0 +1,8 @@
+.item {
+    animation: slide .4s;
+}
+@keyframes slide {
+    from {
+        transform: translateX(100%);
+    }
+}

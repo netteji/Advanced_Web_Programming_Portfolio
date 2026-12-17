@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>chat</title>
+    <style>
+        body {
+            font: 16px system-ui;
+            margin: 2rem;
+        }
+    </style>
+    <body>
+        <section aria-label="Messages" role="log">
+            <p>Welcome</p>
+        </section>
+        <form onsubmit="event.preventDefault();const p=document.createElement('p');p.textContent=this.elements.message.value;document.querySelector('[role=log]').append(p);this.reset()">
+            <label>Message <input name="message" required></label>
+            <button>Send locally</button>
+        </form>
+    </body>
+</html>

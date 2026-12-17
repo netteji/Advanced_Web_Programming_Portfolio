@@ -1,0 +1,3 @@
+.item {
+    transform: perspective(500px) rotateY(25deg);
+}

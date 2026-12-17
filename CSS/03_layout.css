@@ -1,0 +1,8 @@
+.demo {
+    container-type: inline-size;
+}
+@container (min-width:400px) {
+    .item {
+        font-size: 2rem;
+    }
+}

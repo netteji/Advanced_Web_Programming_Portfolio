@@ -1,0 +1,8 @@
+:root {
+    --space: 1rem;
+    --accent: teal;
+}
+.item {
+    padding: var(--space);
+    border-color: var(--accent);
+}

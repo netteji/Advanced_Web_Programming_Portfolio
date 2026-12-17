@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>canvas</title>
+    <style>
+        body {
+            font: 16px system-ui;
+            margin: 2rem;
+        }
+    </style>
+    <body>
+        <canvas width="300" height="150" aria-label="Drawing area"></canvas>
+        <script>
+            const c = document.querySelector("canvas");
+            c.onpointerdown = e => {
+                const b = c.getBoundingClientRect();
+                c.getContext("2d").fillRect(e.clientX - b.left, e.clientY - b.top, 8, 8);
+            };
+        </script>
+    </body>
+</html>

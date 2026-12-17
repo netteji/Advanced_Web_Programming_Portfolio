@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>template</title>
+    <style>
+        body {
+            font: 16px system-ui;
+            margin: 2rem;
+        }
+    </style>
+    <body>
+        <template id="card">
+            <article>
+                <h2>Reusable card</h2>
+            </article>
+        </template>
+        <script>
+            document.body.append(document.querySelector("template").content.cloneNode(true));
+        </script>
+    </body>
+</html>
